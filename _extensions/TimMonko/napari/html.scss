@@ -29,3 +29,10 @@ a { text-underline-offset: .15em; }
 div.sourceCode, pre.sourceCode, pre:not(.sourceCode) { background-color: rgba($body-color, .05) !important; border: 1px solid rgba($body-color, .10); border-radius: 10px; }
 pre code, div.sourceCode code { background: transparent !important; }
 :not(pre) > code { background-color: rgba($body-color, .08) !important; color: inherit !important; padding: .1em .35em; border-radius: 4px; }
+
+// form inputs (the listing filter, search): quiet, on the page ground, both modes
+.form-control, .input-group-text, .form-select { background-color: rgba($body-color, .04); color: $body-color; border-color: rgba($body-color, .18); }
+.form-control:focus { background-color: rgba($body-color, .06); color: $body-color; border-color: rgba($link-color, .6); box-shadow: 0 0 0 .2rem rgba($link-color, .2); }
+.form-control::placeholder { color: $secondary; opacity: 1; }
+.quarto-listing-filter .input-group-text { border-right: 0; color: $secondary; }
+.quarto-listing-filter .form-control { border-left: 0; }

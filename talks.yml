@@ -1,16 +1,19 @@
 # Talks, workshops and other appearances, newest first. talks.qmd lists them.
 #
 # Fields: title, date (YYYY-MM-DD), event, categories (one of: talk,
-# workshop, tutorial, panel, demo, poster), with (co-presenters).
+# workshop (tutorials too), demo, poster), with (co-presenters).
 # Links (all optional): youtube (video id), start (seconds into the video),
 # slides, materials, abstract.
+# image: a thumbnail for talks without a video, e.g. the title slide of a
+# napari-talks deck (images/talks/<deck>.jpg; see README for how to make one).
 # when: overrides the date shown, when the day or month isn't known.
 
-- title: "You've learned napari. Now meet the people behind it."
+- title: "From napari to You and Back: How to contribute"
   date: 2026-11-23
   event: Crick BioImage Analysis Symposium (CBIAS) 2026, London
   categories: [talk]
   slides: https://timmonko.github.io/napari-talks/talks/2026-11-cbias/
+  image: images/talks/2026-11-cbias.jpg
 
 - title: "Introduction to napari, part two: with Python"
   date: 2026-09-30
@@ -44,7 +47,7 @@
 - title: Create custom image visualization and analysis tools with napari
   date: 2026-07-13
   event: SciPy 2026, Minneapolis
-  categories: [tutorial]
+  categories: [workshop]
   with: Ashley Anderson
   materials: https://napari.org/workshops/extend/setup/
   abstract: https://pretalx.com/scipy-2026/talk/FVRNKP/
@@ -71,7 +74,7 @@
 - title: Create custom image visualization and analysis tools with napari
   date: 2025-07-08
   event: SciPy 2025, Tacoma
-  categories: [tutorial]
+  categories: [workshop]
   with: Draga Doncila Pop and Peter Sobolewski
   materials: https://dragadoncila.github.io/napari-scipy2025-workshop/
   abstract: https://cfp.scipy.org/scipy2025/talk/MDJVGA/
@@ -79,7 +82,7 @@
 - title: "Careers speaker series: the BioImaging ToolBox"
   date: 2025-05-01
   event: BioImaging North America, Early Career Working Group
-  categories: [panel]
+  categories: [talk]
   youtube: VC7VogEoMUY
   start: 2770
 

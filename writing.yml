@@ -1,0 +1,24 @@
+# Blog posts and other writing, newest first. writing.qmd lists them.
+# Fields: title, date, path (the link), venue, with (co-authors).
+
+- title: "We're hiring Developers-in-Residence!"
+  date: 2026-09-25
+  path: https://napari.org/island-dispatch/blog/dir-job-search.html
+  venue: napari blog
+  with: Draga Doncila Pop
+
+- title: Building the napari Plugin Sustainability Initiative
+  date: 2026-02-22
+  path: https://napari.org/island-dispatch/blog/plugin-sustainability-initiative.html
+  venue: napari blog
+
+- title: "URSSI Fall 2025 Fellowship: Building Sustainable Plugin Ecosystems in Scientific Software"
+  date: 2025-11-24
+  path: https://urssi.us/blog/2025/11/24/urssi-fall-2025-fellowship-building-sustainable-plugin-ecosystems-in-scientific-software/
+  venue: URSSI blog
+
+- title: "Xarray ❤️ napari"
+  date: 2025-10-24
+  path: https://napari.org/island-dispatch/blog/napari-xarray.html
+  venue: napari blog
+  with: Ian Hunt-Isaak

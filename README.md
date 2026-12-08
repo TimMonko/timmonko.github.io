@@ -12,7 +12,9 @@ pixi run theme v0.2.0  # install a theme release locally
 
 - **About**: `index.qmd`
 - **Talks**: add an entry to `talks.yml` (fields at the top of the file);
-  `talks.ejs` draws the cards.
+  `talks.ejs` draws the cards. A talk without a video can show its deck's
+  title slide: `uv run --with playwright scripts/deck_thumbnail.py <deck>`.
+- **Writing**: add an entry to `writing.yml`.
 - **Projects**: `projects.qmd`
 
 CI (`publish.yml`) installs the latest theme release before rendering, so the

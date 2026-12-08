@@ -1,6 +1,6 @@
 ---
 title: Talks
-description: Talks, workshops and tutorials, mostly about napari.
+description: Talks and workshops, mostly about napari.
 listing:
   id: talks
   contents: talks.yml

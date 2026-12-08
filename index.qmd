@@ -31,12 +31,13 @@ helping people go from using napari to building on it: I look after the docs
 and workshops, keep the core healthy, and support the plugin ecosystem and the
 people who maintain it.
 
-I also build [ndev-kit](https://ndev-kit.github.io), tools for start-to-finish
-batch image analysis in napari without writing code, and
+Before napari, I was a developmental neuroscience researcher at the
+University of Minnesota, where I did my PhD and then a postdoc. Analysing my
+own microscopy images led to [ndev-kit](https://ndev-kit.github.io), tools
+for start-to-finish batch image analysis in napari without writing code.
+
 [nps](https://timmonko.github.io/nps/), which measures how napari's plugin
-ecosystem is doing, as a [URSSI](https://urssi.us) Early Career Fellow.
+ecosystem is doing, began as my [URSSI](https://urssi.us) Early Career
+Fellowship project. I'm based in Minnesota.
 
-Before napari I was a neuroscience researcher at the University of Minnesota.
-I'm based in Minnesota.
-
-[Talks](talks.qmd) · [Projects](projects.qmd)
+[Talks](talks.qmd) · [Writing](writing.qmd) · [Projects](projects.qmd)

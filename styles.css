@@ -23,3 +23,6 @@
 .project-card p { margin-bottom: .5rem; }
 .project-card ul { padding-left: 1.1rem; margin-bottom: .5rem; }
 .project-card .links { display: flex; gap: .9rem; flex-wrap: wrap; font-size: .9rem; margin: 0; }
+.project-card .repos { display: flex; gap: .4rem; flex-wrap: wrap; margin: 0; }
+.project-card .repos a { font-family: var(--bs-font-monospace); font-size: .8rem; padding: .1rem .45rem; border-radius: 4px; text-decoration: none; background: color-mix(in srgb, var(--bs-link-color) 12%, transparent); }
+.project-group > p { max-width: 46rem; }
