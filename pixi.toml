@@ -10,9 +10,9 @@ python = "3.13.*"
 pyyaml = "*"
 
 [tasks]
-render = { cmd = "python scripts/build_cv.py && quarto render", description = "Render the site to _site/" }
-preview = { cmd = "python scripts/build_cv.py && quarto preview", description = "Preview the site, live" }
+render = { cmd = "python scripts/build.py && quarto render", description = "Render the site to _site/" }
+preview = { cmd = "python scripts/build.py && quarto preview", description = "Preview the site, live" }
 theme = { cmd = "quarto add TimMonko/napari-quarto-theme@{{ tag }} --no-prompt", args = [{ arg = "tag", default = "v0.1.0" }], description = "Install a release of the theme: pixi run theme v0.2.0" }
-cv = { cmd = "python scripts/build_cv.py", description = "Regenerate cv/_generated.md (render and preview do this first)" }
+build = { cmd = "python scripts/build.py", description = "Regenerate _generated/ (the CV and Projects pages; render and preview do this first)" }
 cv-check = { cmd = "python scripts/check_cv.py", description = "Fact-check the CV against Crossref, Europe PMC and ORCID, and its links" }
 reminder = { cmd = "python scripts/reminder.py", description = "Print what might belong on the site (the monthly issue's body)" }

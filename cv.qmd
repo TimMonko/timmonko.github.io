@@ -19,4 +19,4 @@ format-links:
   - html
 ---
 
-{{< include cv/_generated.md >}}
+{{< include _generated/cv.md >}}

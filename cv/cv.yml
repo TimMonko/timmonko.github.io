@@ -1,6 +1,7 @@
-# Tim's CV, as data. scripts/build_cv.py turns this, publications.yml and
-# ../talks.yml into cv/_generated.md, which cv.qmd renders as the CV page
-# and its PDF. Talks and workshops come from talks.yml (the Talks page);
+# Tim's CV, as data. scripts/build.py turns this, publications.yml,
+# ../talks.yml and ../projects.yml (the open-source work, as on the Projects
+# page) into _generated/cv.md, which cv.qmd renders as the CV page and its
+# PDF. Talks and workshops come from talks.yml (the Talks page);
 # `talks` below only holds the ones that are not on the Talks page (research
 # talks without recordings or slides).
 #
@@ -26,29 +27,6 @@ education:
   - degree: BS, Neuroscience; Biochemistry & Molecular Biology
     where: Lebanon Valley College, Annville, PA
     date: 2016
-
-# Open-source roles and projects
-software:
-  - title: napari, community and operations manager; core developer
-    where: "[napari](https://napari.org), a multi-dimensional image viewer for Python"
-    start: 2025
-    end: present
-    bullets:
-      - Community manager and release manager.
-      - "Maintainer of the [napari-plugin-template](https://github.com/napari/napari-plugin-template)."
-      - "Contributor to napari and its docs, workshops, plugin infrastructure and packaging. Cite as napari contributors (2019–2026), [doi:10.5281/zenodo.3555620](https://doi.org/10.5281/zenodo.3555620)."
-  - title: ndev-kit, lead developer
-    where: "[ndev-kit](https://ndev-kit.github.io) (napari-ndev, ndevio, nbatch, ndev-settings)"
-    start: 2023
-    end: present
-    bullets:
-      - Tools for start-to-finish batch microscopy image analysis in napari, without writing code, bridging the napari viewer and batch Python scripting.
-  - title: napari plugin sustainability (nps)
-    where: "[timmonko.github.io/nps](https://timmonko.github.io/nps/)"
-    start: 2025
-    end: present
-    bullets:
-      - Measures the health of napari's plugin ecosystem from GitHub, PyPI and conda-forge data. Began as my URSSI Early Career Fellowship project.
 
 # Hackathons and sprints (not talks): CV only for now
 events:
@@ -134,10 +112,14 @@ teaching:
   - title: Lecturer and teaching assistant, Neurobiology Laboratory (NSCI 4105)
     where: University of Minnesota
     date: 2017
-  - title: Teaching assistant, Genetics, Biochemistry and Chemistry; disabilities tutor (co-created the program); biomedical summer camp assistant
+  - title: Teaching assistant and tutor
     where: Lebanon Valley College
     start: 2013
     end: 2016
+    bullets:
+      - Teaching assistant in genetics, biochemistry and chemistry.
+      - Co-created a tutoring program for students with disabilities, and tutored in it.
+      - Assistant at a biomedical summer camp.
 
 # Research talks that are not on the Talks page
 talks:
@@ -278,7 +260,7 @@ awards:
     detail: "Sustainable practices in napari's plugin ecosystem."
   - title: Science in Society Journalism Award, National Association of Science Writers
     date: 2022-10
-    detail: For "Why are Police Using a World War I–Era Chemical Weapon on Civilians?", Scientific American.
+    detail: "For “Why are Police Using a World War I–Era Chemical Weapon on Civilians?” in *Scientific American*."
   - title: Masonic Institute for the Developing Brain Postdoctoral Fellow Research Award
     start: 2023
   - title: NIH T32 Postdoctoral Training Grant in Hematology
@@ -293,7 +275,7 @@ awards:
     date: 2017
   - title: Owen A. Moe Biochemistry Award, Lebanon Valley College
     date: 2016
-  - title: Camille DeClementi, VMD '90 Scholarship, Lebanon Valley College
+  - title: Camille DeClementi, VMD ’90 Scholarship, Lebanon Valley College
     start: 2013
     end: 2016
   - title: Beta Beta Beta National Biological Honor Society

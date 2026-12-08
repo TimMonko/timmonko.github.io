@@ -16,11 +16,13 @@ pixi run theme v0.2.0  # install a theme release locally
   `talks.ejs` draws the cards. A talk without a video can show its deck's
   title slide: `uv run --with playwright scripts/deck_thumbnail.py <deck>`.
 - **Writing**: add an entry to `writing.yml`.
-- **Projects**: `projects.qmd`
+- **Projects**: edit `projects.yml` (groups of cards, with their repos). The
+  CV's "Open-source work" uses the same cards.
 - **CV** (`cv.qmd`, page and PDF): data in `cv/cv.yml` and
-  `cv/publications.yml`; talks and workshops come from `talks.yml`, so a
-  new talk lands on both. `scripts/build_cv.py` writes `cv/_generated.md`
-  before each render (gitignored). The repo is public: no phone number or
+  `cv/publications.yml`; talks and workshops come from `talks.yml` and the
+  open-source work from `projects.yml`, so each lands on both.
+  `scripts/build.py` writes `_generated/` (gitignored) before each render;
+  `cv/typst-show.typ` is the PDF's layout. The repo is public: no phone number or
   private details in `cv/`.
 
 CI (`publish.yml`) installs the latest theme release before rendering, so the
