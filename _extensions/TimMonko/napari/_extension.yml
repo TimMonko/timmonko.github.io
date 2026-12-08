@@ -15,6 +15,7 @@ contributes:
         light: [cosmo, brand, html.scss]
         dark: [cosmo, brand, html.scss]
       respect-user-color-scheme: true
+      include-in-header: html-header.html
       highlight-style:
         light: github
         dark: nord
