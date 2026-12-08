@@ -1,0 +1,19 @@
+---
+title: Talks
+description: Talks, workshops and tutorials, mostly about napari.
+listing:
+  id: talks
+  contents: talks.yml
+  template: talks.ejs
+  sort: "date desc"
+  date-format: "MMM YYYY"
+  categories: unnumbered
+  sort-ui: false
+  filter-ui: true
+  page-size: 100
+---
+
+Pick a type on the right to filter.
+
+::: {#talks}
+:::

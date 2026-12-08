@@ -1,0 +1,31 @@
+/*-- scss:defaults --*/
+// Colours and fonts come from _brand.yml; this file only adds what the brand
+// cannot say. It is compiled twice, once for light and once for dark.
+$headings-font-weight: 600;
+$border-radius: 10px;
+$card-border-radius: 10px;
+
+/*-- scss:rules --*/
+h1, h2, h3 { text-wrap: balance; }
+h2 { border-bottom-color: rgba($body-color, .15) !important; }
+.navbar { border-bottom: 1px solid rgba($body-color, .12); }
+.navbar-brand, .navbar-title { font-weight: 600; }
+a { text-underline-offset: .15em; }
+
+// small caps label above a heading or a card title
+.kicker { font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: $secondary; margin-bottom: .25rem; }
+.muted { color: $secondary; }
+
+// cards: used by listings and by hand-written card grids
+.card { background: rgba($body-color, .03); border: 1px solid rgba($body-color, .12); }
+.card:hover { border-color: rgba($link-color, .6); }
+.quarto-grid-item .card-title { font-weight: 600; }
+
+// round badges, e.g. talk type
+.np-badge { display: inline-block; padding: .1rem .5rem; border-radius: 4px; font-size: .75rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; background: rgba($link-color, .15); color: $link-color; }
+
+// code on a slightly raised ground in both modes (the default is a light grey
+// that leaves dark-mode code unreadable)
+div.sourceCode, pre.sourceCode, pre:not(.sourceCode) { background-color: rgba($body-color, .05) !important; border: 1px solid rgba($body-color, .10); border-radius: 10px; }
+pre code, div.sourceCode code { background: transparent !important; }
+:not(pre) > code { background-color: rgba($body-color, .08) !important; color: inherit !important; padding: .1em .35em; border-radius: 4px; }

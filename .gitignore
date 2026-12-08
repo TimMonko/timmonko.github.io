@@ -1,0 +1,6 @@
+/.quarto/
+/_site/
+/.pixi/
+*_files/
+
+**/*.quarto_ipynb

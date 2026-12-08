@@ -1,0 +1,64 @@
+---
+title: Projects
+description: Sites and data, napari, and ndev-kit.
+---
+
+::: {.project-group}
+## Sites and data
+
+::: {.project-grid}
+::: {.card .project-card}
+### nps: napari plugin sustainability
+
+How healthy is napari's plugin ecosystem? Who contributes, which plugins
+keep up with napari, what is on conda-forge. Data refreshed from GitHub,
+PyPI and conda-forge. A URSSI Early Career Fellowship project.
+
+[[Site](https://timmonko.github.io/nps/) [Code](https://github.com/TimMonko/nps)]{.links}
+:::
+
+::: {.card .project-card}
+### napari-talks
+
+Slides for my talks about napari, made with Quarto and reveal.js, with
+charts drawn from nps at build time.
+
+[[Slides](https://timmonko.github.io/napari-talks/) [Code](https://github.com/TimMonko/napari-talks)]{.links}
+:::
+:::
+:::
+
+::: {.project-group}
+## napari
+
+::: {.project-grid}
+::: {.card .project-card}
+### What I work on
+
+- **Docs and workshops**: the napari docs and the workshop materials
+- **Core maintenance**: tests, bug fixes, vispy and the Qt interface
+- **napari-metadata**: viewing and editing image metadata in napari
+- **The plugin ecosystem**: the plugin template, npe2, the napari hub and
+  the plugin manager
+- **Packaging and releases**
+
+[[napari.org](https://napari.org) [My PRs](https://github.com/pulls?q=is%3Apr+author%3ATimMonko+org%3Anapari+is%3Amerged)]{.links}
+:::
+:::
+:::
+
+::: {.project-group}
+## ndev-kit
+
+::: {.project-grid}
+::: {.card .project-card}
+### ndev-kit
+
+Start-to-finish batch image analysis in napari, without writing code: read
+any microscopy format, process folders of images, and measure the results.
+Packages include ndevio, nbatch and ndev-settings.
+
+[[Docs](https://ndev-kit.github.io) [GitHub](https://github.com/ndev-kit)]{.links}
+:::
+:::
+:::

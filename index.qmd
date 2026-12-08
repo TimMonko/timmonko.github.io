@@ -1,0 +1,42 @@
+---
+title: Tim Monko
+subtitle: napari community and operations manager
+image: https://avatars.githubusercontent.com/u/47310455?v=4
+image-alt: Tim Monko
+about:
+  template: trestles
+  image-shape: round
+  image-width: 14em
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/TimMonko
+    - icon: person-vcard
+      text: ORCID
+      href: https://orcid.org/0000-0003-4905-757X
+    - icon: bluesky
+      text: Bluesky
+      href: https://bsky.app/profile/timmonko.bsky.social
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/tim-monko/
+    - icon: envelope
+      text: tim@napari.org
+      href: mailto:tim@napari.org
+---
+
+I'm the community and operations manager for [napari](https://napari.org),
+the fast, interactive, multi-dimensional image viewer for Python. My job is
+helping people go from using napari to building on it: I look after the docs
+and workshops, keep the core healthy, and support the plugin ecosystem and the
+people who maintain it.
+
+I also build [ndev-kit](https://ndev-kit.github.io), tools for start-to-finish
+batch image analysis in napari without writing code, and
+[nps](https://timmonko.github.io/nps/), which measures how napari's plugin
+ecosystem is doing, as a [URSSI](https://urssi.us) Early Career Fellow.
+
+Before napari I was a neuroscience researcher at the University of Minnesota.
+I'm based in Minnesota.
+
+[Talks](talks.qmd) · [Projects](projects.qmd)

@@ -1,0 +1,41 @@
+title: napari
+author: Tim Monko
+version: 0.1.0
+quarto-required: ">=1.8.0"
+contributes:
+  # Applies _brand.yml (colours, fonts) to the whole project that installs this.
+  metadata:
+    project:
+      brand: _brand.yml
+  formats:
+    # format: napari-html, for websites. Light and dark from the brand,
+    # following the reader's system setting, with the navbar toggle.
+    html:
+      theme:
+        light: [cosmo, brand, html.scss]
+        dark: [cosmo, brand, html.scss]
+      respect-user-color-scheme: true
+      highlight-style:
+        light: github
+        dark: nord
+    # format: napari-revealjs, for slides (1280 x 720, dark first; T toggles).
+    revealjs:
+      theme: [revealjs.scss]
+      width: 1280
+      height: 720
+      margin: 0
+      min-scale: 0.2
+      max-scale: 2.0
+      center: false
+      transition: none
+      background-transition: none
+      controls: false
+      progress: false
+      slide-number: c/t
+      hash: true
+      menu: false
+      fig-format: svg
+      code-line-numbers: false
+      highlight-style: nord
+      include-in-header: header.html
+      include-after-body: after-body.html

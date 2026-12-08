@@ -1,0 +1,15 @@
+[workspace]
+name = "timmonko.github.io"
+description = "Tim Monko's personal site"
+channels = ["conda-forge"]
+platforms = ["win-64", "linux-64", "osx-arm64", "osx-64"]
+
+[dependencies]
+quarto = ">=1.8"
+python = "3.13.*"
+
+[tasks]
+render = { cmd = "quarto render", description = "Render the site to _site/" }
+preview = { cmd = "quarto preview", description = "Preview the site, live" }
+theme = { cmd = "quarto add TimMonko/napari-quarto-theme@{{ tag }} --no-prompt", args = [{ arg = "tag", default = "v0.1.0" }], description = "Install a release of the theme: pixi run theme v0.2.0" }
+reminder = { cmd = "python scripts/reminder.py", description = "Print what might belong on the site (the monthly issue's body)" }
