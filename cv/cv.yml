@@ -33,9 +33,9 @@ experience:
     start: 2025
     end: present
     bullets:
-      - Community manager; welcomes newcomers and helps users become contributors through community meetings, onboarding, sprints, hackathons and the napari blog.
-      - Release manager, and maintainer of the napari docs, workshops and plugin template.
-      - Supports the plugin ecosystem (plugin engine, hub and manager), packaging and shared CI.
+      - Community manager; mentors  newcomers and helps users become contributors through community meetings, hackathons, workshops, documentation, and conferences.
+      - Maintainer of the core napari project, with frequent release manager role, and developer of new features across many related libraries.
+      - Supports the plugin ecosystem (plugin engine, hub and manager), through tooling (napari-plugin-template), documentation, and community engagement.
   - title: Postdoctoral researcher
     where: Department of Pediatrics, Division of Neonatology, University of Minnesota
     with: Thomas W. Bastian, PhD
