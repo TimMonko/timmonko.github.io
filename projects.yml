@@ -1,0 +1,86 @@
+# What I work on, as cards. scripts/build.py turns this into the Projects page
+# (projects.qmd).
+#
+# A group: id, name, intro (Markdown), links, cards.
+# A card: title, text (Markdown, one or two sentences), links ({text, href}),
+# repos (owner/name; shown as chips with the name only).
+
+- id: sites
+  name: Sites and data
+  intro: Sites I built and keep running.
+  cards:
+    - title: "nps: napari plugin sustainability"
+      text: >-
+        How healthy is napari's plugin ecosystem? Who contributes, which
+        plugins keep up with napari, what is on conda-forge. Data refreshed
+        from GitHub, PyPI and conda-forge. Began as my URSSI Early Career
+        Fellowship project.
+      links:
+        - {text: Site, href: "https://timmonko.github.io/nps/"}
+      repos: [TimMonko/nps]
+    - title: napari-talks
+      text: >-
+        Slides for my talks about napari, made with Quarto and reveal.js,
+        with charts drawn from nps at build time.
+      links:
+        - {text: Slides, href: "https://timmonko.github.io/napari-talks/"}
+      repos: [TimMonko/napari-talks]
+    - title: napari-quarto-theme
+      text: >-
+        napari's look for Quarto websites and slides, shared by this site,
+        nps and napari-talks.
+      links:
+        - {text: Sample, href: "https://timmonko.github.io/napari-quarto-theme/"}
+      repos: [TimMonko/napari-quarto-theme]
+
+- id: napari
+  name: napari
+  intro: >-
+    What I work on in [napari](https://napari.org), a multi-dimensional image
+    viewer for Python, and where.
+  cards:
+    - title: Community
+      text: >-
+        Welcoming newcomers and helping users become contributors: community
+        meetings, onboarding, sprints and hackathons, and the napari blog.
+      repos: [napari/island-dispatch]
+    - title: Docs and workshops
+      text: The napari docs and the workshop materials I teach from.
+      repos: [napari/docs, napari/workshops, napari/napari-sphinx-theme]
+    - title: The viewer
+      text: Tests, bug fixes, rendering (vispy) and the Qt interface.
+      repos: [napari/napari]
+    - title: Plugin ecosystem
+      text: >-
+        Everything a plugin author touches: the template to start from, the
+        plugin engine, the hub to be found on, the manager to be installed
+        with.
+      repos: [napari/napari-plugin-template, napari/npe2, napari/hub-lite, napari/napari-plugin-manager, napari/npe2api]
+    - title: Image metadata
+      text: Viewing and editing image metadata, such as scale and units, in napari.
+      repos: [napari/napari-metadata]
+    - title: Packaging and releases
+      text: Release management, the bundled installers and shared CI.
+      repos: [napari/packaging, napari/napari-release-tools, napari/shared-workflows]
+
+- id: ndev-kit
+  name: ndev-kit
+  intro: >-
+    Start-to-finish batch image analysis in napari, without writing code:
+    read any microscopy format, process folders of images, and measure the
+    results.
+  links:
+    - {text: Docs, href: "https://ndev-kit.github.io"}
+    - {text: GitHub, href: "https://github.com/ndev-kit"}
+  cards:
+    - title: Reading images
+      text: Read, write and manage image data, with its metadata, in napari.
+      repos: [ndev-kit/ndevio]
+    - title: Batch processing
+      text: >-
+        Run the same steps over folders of images: batch utilities and
+        Dask-backed workflows.
+      repos: [ndev-kit/nbatch, ndev-kit/ndev-workflows]
+    - title: The kit
+      text: napari widgets for start-to-finish batch processing, and their shared settings.
+      repos: [ndev-kit/napari-ndev, ndev-kit/ndev-settings]

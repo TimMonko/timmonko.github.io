@@ -1,0 +1,23 @@
+<%
+// One card per entry in events.yml (talks, workshops, hackathons, other). The thumbnail comes from the YouTube id;
+// otherwise the entry's image (e.g. a title slide), else a plain tile with its type.
+// No indentation below: Quarto reads the output as Markdown, where indented
+// lines become code blocks.
+const youtubeUrl = (item) => item.youtube ? `https://youtu.be/${item.youtube}${item.start ? `?t=${item.start}` : ''}` : undefined;
+// a link when the entry has somewhere to go (hackathons often don't)
+const linkOr = (href, cls, inner) => href ? `<a class="${cls}" href="${href}">${inner}</a>` : `<span class="${cls}">${inner}</span>`;
+const kind = (item) => item.kind || (item.categories && item.categories[0]) || 'talk';
+%>
+<div class="talk-grid list">
+<% for (const item of items) { const video = youtubeUrl(item); const href = video || item.slides || item.materials || item.abstract; %>
+<div class="card talk-card" <%= metadataAttrs(item) %>>
+<%= linkOr(href, 'talk-thumb', item.youtube ? `<img src="https://i.ytimg.com/vi/${item.youtube}/mqdefault.jpg" alt="" loading="lazy">` : item.image ? `<img src="${item.image}" alt="" loading="lazy">` : `<span class="talk-thumb-blank">${kind(item)}</span>`) %>
+<div class="card-body">
+<div class="talk-meta"><span class="np-badge"><%= kind(item) %></span> <span class="muted listing-date"><%= item.when || item.date %></span></div>
+<h3 class="card-title listing-title"><%= linkOr(href, '', item.title) %></h3>
+<% if (item.event || item.with) { %><p class="muted talk-event"><%= item.event || '' %><% if (item.with) { %><%= item.event ? ' · ' : '' %>with <%= item.with %><% } %></p><% } %>
+<p class="talk-links"><% if (video) { %><a href="<%- video %>">Video</a><% } %><% if (item.slides) { %><a href="<%- item.slides %>">Slides</a><% } %><% if (item.materials) { %><a href="<%- item.materials %>">Materials</a><% } %><% if (item.abstract) { %><a href="<%- item.abstract %>">Abstract</a><% } %></p>
+</div>
+</div>
+<% } %>
+</div>

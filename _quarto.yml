@@ -1,0 +1,33 @@
+project:
+  type: website
+  output-dir: _site
+  render: [index.qmd, events.qmd, writing.qmd, projects.qmd, cv.qmd]
+
+website:
+  title: Tim Monko
+  site-url: https://timmonko.github.io
+  description: napari community and operations manager
+  navbar:
+    left:
+      - href: index.qmd
+        text: About
+      - events.qmd
+      - writing.qmd
+      - projects.qmd
+      - href: cv.qmd
+        text: CV
+    right:
+      - icon: github
+        href: https://github.com/TimMonko
+        aria-label: GitHub
+      - icon: bluesky
+        href: https://bsky.app/profile/timmonko.bsky.social
+        aria-label: Bluesky
+  page-footer:
+    left: "Tim Monko"
+    right: "Built with [Quarto](https://quarto.org) and [napari-quarto-theme](https://github.com/TimMonko/napari-quarto-theme)"
+
+format:
+  napari-html:
+    toc: false
+    css: styles.css

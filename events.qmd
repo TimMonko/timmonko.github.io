@@ -1,0 +1,19 @@
+---
+title: Events
+description: Talks, workshops, hackathons and sprints, mostly about napari.
+listing:
+  id: events
+  contents: events.yml
+  template: events.ejs
+  sort: "date desc"
+  date-format: "MMM YYYY"
+  categories: unnumbered
+  sort-ui: false
+  filter-ui: true
+  page-size: 100
+---
+
+Pick a type on the right to filter.
+
+::: {#events}
+:::

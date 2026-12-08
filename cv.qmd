@@ -1,0 +1,22 @@
+---
+title: Timothy R. Monko, PhD
+subtitle: napari community and operations manager; developer and maintainer of open-source scientific Python
+pagetitle: CV · Tim Monko
+format:
+  napari-html:
+    toc: true
+    toc-title: Sections
+  typst:
+    papersize: us-letter
+    margin: {x: 1.9cm, top: 1.7cm, bottom: 2cm}
+    template-partials: [cv/typst-show.typ]
+# Quarto also lists every format under "Other Formats" unless this list has
+# a plain format name; `html` (the page itself, never listed) switches that off
+format-links:
+  - format: typst
+    text: PDF
+    icon: file-pdf
+  - html
+---
+
+{{< include _generated/cv.md >}}

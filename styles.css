@@ -1,0 +1,42 @@
+/* Site-only layout. Colours come from the theme through Bootstrap's CSS
+   variables, so they follow light/dark and any theme release. */
+
+/* talks page: a grid of cards */
+.talk-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.25rem; margin-top: 1rem; }
+.talk-card { overflow: hidden; }
+.talk-thumb { display: block; text-decoration: none; aspect-ratio: 16 / 9; background: color-mix(in srgb, var(--bs-body-color) 6%, transparent); }
+.talk-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.talk-thumb-blank { display: grid; place-items: center; height: 100%; font-size: .9rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--bs-secondary-color); }
+.talk-card .card-body { padding: .9rem 1rem 1rem; }
+.talk-meta { display: flex; gap: .5rem; align-items: center; font-size: .85rem; margin-bottom: .4rem; }
+.talk-card .card-title { font-size: 1.05rem; line-height: 1.3; margin: 0 0 .35rem; border: 0; }
+.talk-card .card-title a { color: inherit; text-decoration: none; }
+.talk-card .card-title a:hover { color: var(--bs-link-color); }
+.talk-event { font-size: .9rem; margin-bottom: .5rem; }
+.talk-links { display: flex; gap: .9rem; flex-wrap: wrap; font-size: .9rem; margin: 0; }
+
+/* projects page */
+.project-group { margin-top: 2rem; }
+.project-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.25rem; }
+.project-card { padding: 1.1rem 1.2rem; }
+.project-card h3 { font-size: 1.15rem; margin: 0 0 .4rem; border: 0; }
+.project-card p { margin-bottom: .5rem; }
+.project-card ul { padding-left: 1.1rem; margin-bottom: .5rem; }
+.project-card .links { display: flex; gap: .9rem; flex-wrap: wrap; font-size: .9rem; margin: 0; }
+.project-card .repos { display: flex; gap: .4rem; flex-wrap: wrap; margin: 0; }
+.project-card .repos a { font-family: var(--bs-font-monospace); font-size: .8rem; padding: .1rem .45rem; border-radius: 4px; text-decoration: none; background: color-mix(in srgb, var(--bs-link-color) 12%, transparent); }
+.project-group > p { max-width: 46rem; }
+
+/* CV */
+.cv-links { color: var(--bs-secondary-color); }
+.cv-item { margin: 0 0 .9rem; }
+.cv-item > p:first-child { display: flex; justify-content: space-between; gap: 1rem; margin: 0; }
+.cv-title { flex: 1; }
+.cv-date { flex: none; color: var(--bs-secondary-color); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.cv-where { color: var(--bs-secondary-color); }
+.cv-item p { margin: 0; }
+.cv-item ul { margin: .25rem 0 0; }
+/* the CV's repo names: the code style is enough, no underline */
+.cv-item li a:has(code) { text-decoration: none; }
+/* an event title without a link looks like one with a link */
+.talk-card .card-title > span { font-weight: 400; }

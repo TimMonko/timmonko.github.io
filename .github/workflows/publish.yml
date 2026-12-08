@@ -1,0 +1,62 @@
+# Render the site and deploy it to GitHub Pages (Settings -> Pages -> Source:
+# GitHub Actions). Builds with the latest release of napari-quarto-theme, so a
+# theme release reaches this site on the next build; the monthly run makes sure
+# there is one.
+name: Publish site
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 13 1 * *" # 1st of the month
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: prefix-dev/setup-pixi@v0.11.3
+        with:
+          cache: true
+
+      # before `quarto add`: it reads the whole project, and the CV and
+      # Projects pages include files that scripts/build.py writes
+      - name: Generate the CV and Projects pages
+        run: pixi run build
+
+      - name: Install the latest theme release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag=$(gh release view --repo TimMonko/napari-quarto-theme --json tagName --jq .tagName)
+          echo "napari-quarto-theme $tag"
+          rm -rf _extensions/TimMonko/napari
+          pixi run quarto add "TimMonko/napari-quarto-theme@$tag" --no-prompt
+
+      - run: pixi run render
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,6 @@
+---
+title: Projects
+description: Sites and data, napari, and ndev-kit.
+---
+
+{{< include _generated/projects.md >}}

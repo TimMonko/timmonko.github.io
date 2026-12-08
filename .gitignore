@@ -1,0 +1,11 @@
+/.quarto/
+/_site/
+/.pixi/
+*_files/
+
+**/*.quarto_ipynb
+/_generated/
+/site_libs/
+/*-listing.json
+/*.html
+/cv.typ

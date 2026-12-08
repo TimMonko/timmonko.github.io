@@ -1,0 +1,19 @@
+---
+title: Writing
+description: Blog posts, mostly on the napari blog, [Island Dispatch](https://napari.org/island-dispatch/).
+listing:
+  id: writing
+  contents: writing.yml
+  type: table
+  fields: [date, title, venue, with]
+  field-display-names:
+    venue: Where
+    with: With
+  sort: "date desc"
+  date-format: "MMM YYYY"
+  sort-ui: false
+  filter-ui: false
+---
+
+::: {#writing}
+:::

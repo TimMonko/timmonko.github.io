@@ -1,0 +1,166 @@
+# Talks, workshops, hackathons and the rest, newest first. events.qmd lists
+# them; the CV takes its talks, workshops and hackathons from here too.
+#
+# Fields: title, date (YYYY-MM-DD; end: for several days), event (where),
+# categories (one of: talk (panels too), workshop (tutorials too), hackathon
+# (sprints too), other), kind (the badge, for `other`: demo, poster),
+# with (co-presenters), detail (a sentence, shown on the CV).
+# The CV lists posters from cv/cv.yml, so a poster here is page-only.
+# Links (all optional): youtube (video id), start (seconds into the video),
+# slides, materials, abstract.
+# image: a thumbnail for talks without a video, e.g. the title slide of a
+# napari-talks deck (images/talks/<deck>.jpg; see README for how to make one).
+# when: overrides the date shown, when the day or month isn't known.
+
+- title: "From napari to You and Back: How to contribute"
+  date: 2026-11-23
+  event: Crick BioImage Analysis Symposium (CBIAS) 2026, London
+  categories: [talk]
+  slides: https://timmonko.github.io/napari-talks/talks/2026-11-cbias/
+  image: images/talks/2026-11-cbias.jpg
+
+- title: "Introduction to napari, part two: with Python"
+  date: 2026-09-30
+  event: I2K x BINA 2026 Community Congress, Madison
+  categories: [workshop]
+  youtube: yOTq3AoHEqI
+  materials: https://napari.org/workshops/
+
+- title: "Introduction to napari, part one: the GUI"
+  date: 2026-09-30
+  event: I2K x BINA 2026 Community Congress, Madison
+  categories: [workshop]
+  youtube: htL1Gv6ZVLE
+  materials: https://napari.org/workshops/
+
+- title: "napari: explorative visualization and workflow building for scientific data analysis"
+  date: 2026-07-23
+  event: EuroSciPy 2026, Kraków
+  categories: [workshop]
+  with: Lorenzo Gaifas and Grzegorz Bokota
+  abstract: https://pretalx.com/euroscipy-2026/talk/TRFRMH/
+
+- title: "(Re)-connecting foundational libraries with their communities: successes, failures, and surprises in building the napari plugin sustainability initiative"
+  date: 2026-07-20
+  event: EuroSciPy 2026, Kraków
+  categories: [talk]
+  youtube: rxpXiwJjlDA
+  start: 6773
+  abstract: https://pretalx.com/euroscipy-2026/talk/EALXXJ/
+
+- title: "(Re)-connecting foundational libraries with their communities: successes, failures, and surprises in building the napari plugin sustainability initiative"
+  date: 2026-07-17
+  event: SciPy 2026, Minneapolis
+  categories: [talk]
+  youtube: PJcK1DTHanY
+  abstract: https://pretalx.com/scipy-2026/talk/UNFTFU/
+
+- title: napari tools plenary
+  date: 2026-07-16
+  event: SciPy 2026, Minneapolis
+  categories: [talk]
+  youtube: ZjLmCenqj2o
+  start: 1306
+
+- title: Create custom image visualization and analysis tools with napari
+  date: 2026-07-13
+  event: SciPy 2026, Minneapolis
+  categories: [workshop]
+  with: Ashley Anderson
+  materials: https://napari.org/workshops/extend/setup/
+  abstract: https://pretalx.com/scipy-2026/talk/FVRNKP/
+
+- title: Introduction to napari (pilot workshop)
+  date: 2026-03-25
+  event: napari, online
+  categories: [workshop]
+  materials: https://napari.org/workshops/past-workshops
+
+- title: "Documentation and versioning, open data, and software design"
+  date: 2025-08-13
+  event: URSSI Summer School, University of Alaska Fairbanks
+  categories: [workshop]
+  materials: https://timmonko.github.io/urssi-docs/
+
+- title: Establishing a welcoming open source community to encourage lurkers and empower contributors
+  date: 2025-07-01
+  when: "Jul 2025"
+  event: Python in Heliophysics Community telecon
+  categories: [talk]
+
+- title: "From the outside, in: how the napari community supports users and empowers transition to contribution"
+  date: 2025-07-11
+  event: SciPy 2025, Tacoma
+  categories: [talk]
+  youtube: kAS-3WDAu8Y
+  abstract: https://cfp.scipy.org/scipy2025/talk/LND7LC/
+
+- title: Create custom image visualization and analysis tools with napari
+  date: 2025-07-08
+  event: SciPy 2025, Tacoma
+  categories: [workshop]
+  with: Draga Doncila Pop and Peter Sobolewski
+  materials: https://napari.org/napari-scipy2025-workshop/
+  abstract: https://cfp.scipy.org/scipy2025/talk/MDJVGA/
+
+- title: "The BioImaging ToolBox: software tools for pre-nalysis, imaging, analysis and processing"
+  date: 2025-05-01
+  event: BioImaging North America Careers Speaker Series
+  categories: [talk]
+  youtube: VC7VogEoMUY
+  start: 2770
+
+- title: "napari-ndev 0.11: a ready-made nuclei segmentation and measurement pipeline"
+  date: 2025-02-10
+  categories: [other]
+  kind: demo
+  youtube: AsYcS1ABgkA
+
+- title: "Introducing napari-ndev: start-to-finish batch analysis without code"
+  date: 2024-10-01
+  when: "Oct 2024"
+  event: Virtual I2K 2024
+  categories: [workshop]
+  youtube: 8xvMDlrItuI
+  materials: https://ndev-kit.github.io/tutorial/00_setup/
+
+- title: High-throughput image processing with napari-ndev for the generalizable quantification of neurodevelopment
+  date: 2024-10-02
+  when: "Oct 2024"
+  event: BioImaging North America (BINA) 2024, Madison, and Minnesota BioImaging Symposium, Austin
+  categories: [talk]
+
+- title: High-throughput image processing with napari-ndev for the generalizable quantification of neurodevelopment
+  date: 2024-10-01
+  when: "Oct 2024"
+  event: BioImaging North America (BINA) 2024, Madison
+  categories: [other]
+  kind: poster
+  materials: https://ndev-kit.github.io/BINA_poster/
+
+- title: naPLari hackathon
+  date: 2026-07-24
+  end: 2026-07-29
+  event: Kraków, Poland
+  categories: [hackathon]
+
+- title: EuroSciPy 2026 sprints
+  date: 2026-07-18
+  end: 2026-07-19
+  event: EuroSciPy 2026, Kraków
+  categories: [hackathon]
+  detail: Mentored new contributors to napari, for some their first open-source contribution.
+
+- title: napari hackathon, Global BioImage Analysts' Society (GBIAS) conference 2025
+  date: 2025-10-26
+  end: 2025-10-29
+  event: RIKEN BDR, Kobe, Japan
+  categories: [hackathon]
+  detail: Co-led an 11-person, multi-day hackathon with the core team and community contributors.
+
+- title: SciPy 2025 sprints
+  date: 2025-07-12
+  when: "Jul 2025"
+  event: SciPy 2025, Tacoma
+  categories: [hackathon]
+  detail: Welcomed and mentored new contributors; planned collaborations with other Python packages.
