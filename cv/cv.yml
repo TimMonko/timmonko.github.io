@@ -40,7 +40,7 @@ experience:
     where: Department of Pediatrics, Division of Neonatology, University of Minnesota
     with: Thomas W. Bastian, PhD
     start: 2022
-    end: 2026
+    end: 2026-03
     bullets:
       - Studied how mitochondrial function and cytoskeletal dynamics interact in primary neuronal cultures, to understand deficits in axon outgrowth and bioenergetics in disease models including iron deficiency.
       - Developed automated, high-throughput image analysis with machine learning for multivariate spatiotemporal morphology (released as napari-ndev), used in collaborations on embryonic neural development, neuro-immune interactions and hematologic disorders.
@@ -145,6 +145,12 @@ mentorship:
   - name: Ella Borgenheimer
     who: Nakagawa Lab
     project: Independent project using Mosaic Analysis with Double Markers (MADM) to study neocortical neurogenesis.
+  - name: Armando Thull
+    who: Nakagawa Lab
+    project: Research on how thalamocortical axons regulate neocortical development.
+  - name: Emma Breyak
+    who: Nakagawa Lab
+    project: Research on how thalamocortical axons regulate neocortical development.
 
 # Research talks that are not on the Talks page
 talks:
