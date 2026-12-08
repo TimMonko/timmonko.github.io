@@ -36,10 +36,5 @@
 .cv-where { color: var(--bs-secondary-color); }
 .cv-item p { margin: 0; }
 .cv-item ul { margin: .25rem 0 0; }
-
-/* the CV's open-source cards: the Projects page's, smaller */
-.cv-cards { grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: .75rem; margin: .6rem 0 .3rem; }
-.cv-cards .project-card { padding: .7rem .8rem; font-size: .9rem; }
-.cv-cards .card-title { display: block; font-weight: 600; margin-bottom: .25rem; }
-.cv-cards .project-card p { margin-bottom: .4rem; }
-.cv-cards .repos a { font-size: .72rem; }
+/* the CV's repo names: the code style is enough, no underline */
+.cv-item li a:has(code) { text-decoration: none; }

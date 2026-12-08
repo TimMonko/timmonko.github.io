@@ -24,28 +24,6 @@
 )
 #let cv-detail(body) = text(fill: cv-muted, size: 0.95em, body)
 
-// The open-source work's cards (projects.yml), three to a row, as on the
-// Projects page: title, a sentence, and the repos as small mono links.
-#let cv-card(title, body, repos) = stack(
-  spacing: 0.45em,
-  text(weight: 600, title),
-  text(size: 0.9em, body),
-  if repos.len() > 0 {
-    set text(font: ("IBM Plex Mono", "DejaVu Sans Mono"), size: 0.74em)
-    // box: a repo name never breaks across lines
-    repos.map(((name, url)) => box(link(url, name))).join(h(0.7em))
-  },
-)
-#let cv-cards(..cards) = block(above: 0.6em, grid(
-  columns: (1fr, 1fr, 1fr),
-  column-gutter: 0.5em,
-  row-gutter: 0.5em,
-  inset: (x: 0.6em, y: 0.55em),
-  fill: rgb("#f6f5f8"),
-  stroke: 0.5pt + cv-rule,
-  ..cards.pos(),
-))
-
 #let cv-layout(title: none, subtitle: none, doc) = {
   set page(
     fill: white,
@@ -61,6 +39,8 @@
   set par(leading: 0.5em, spacing: 0.55em, justify: false)
   set strong(delta: 200)
   show link: set text(fill: cv-link)
+  // repo names: small monospace, never broken across lines
+  show raw: it => box(text(font: ("IBM Plex Mono", "DejaVu Sans Mono"), size: 0.88em, it))
   set list(indent: 0.2em, body-indent: 0.55em, spacing: 0.4em, marker: text(fill: cv-muted)[•])
   set enum(indent: 0em, body-indent: 0.6em, spacing: 0.7em, numbering: n => text(fill: cv-muted, size: 0.9em)[#n.])
 

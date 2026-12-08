@@ -3,11 +3,22 @@
 # that are missing here. `authors` is how the paper lists them; `me` marks
 # Tim's position (counted from 1) so the CV can bold it.
 # status: in-preparation | preprint | (omit for published)
+# type: software for a software record (a DataCite DOI, e.g. Zenodo: the
+# Crossref check skips it); `authors` may be a group name.
 
 - title: "napari-ndev: a generalizable start-to-finish plugin for batch bioimage processing and analysis without code"
   authors: [TR Monko]
   me: 1
   status: in-preparation
+
+- title: "napari: a multi-dimensional image viewer for Python"
+  type: software
+  authors: ["napari contributors, including TR Monko"]
+  me: 1
+  journal: Zenodo
+  year: 2026
+  doi: 10.5281/zenodo.3555620
+  note: one of 155 listed creators
 
 - title: Iron Deficiency Impairs Mitochondrial Energetics and Early Axonal Growth and Branching in Developing Hippocampal Neurons
   authors: [DC Mendez, K Devgun, LH Carlson, DJ Mickelson, TR Monko, L Reeves, LM Lanier, MK Georgieff, TW Bastian]

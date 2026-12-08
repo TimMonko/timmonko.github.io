@@ -48,7 +48,7 @@ def check_dois(pubs: list[dict]) -> list[str]:
     problems = []
     for p in pubs:
         doi = p.get("doi")
-        if not doi:
+        if not doi or p.get("type") == "software":  # DataCite, not Crossref
             continue
         try:
             m = get_json(f"https://api.crossref.org/works/{urllib.parse.quote(doi)}")["message"]

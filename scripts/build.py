@@ -109,8 +109,7 @@ def escape_typst(s: str) -> str:
 # --- CV pieces ---------------------------------------------------------------
 
 
-def entry(title: str, date: str, lines: list[str] | None = None, bullets: list[str] | None = None,
-          extra: str = "") -> str:
+def entry(title: str, date: str, lines: list[str] | None = None, bullets: list[str] | None = None) -> str:
     """One CV entry: title on the left, date on the right, details below.
 
     The PDF wraps it in #cv-entry, which keeps an entry on one page, and its
@@ -129,8 +128,6 @@ def entry(title: str, date: str, lines: list[str] | None = None, bullets: list[s
     if bullets:
         out.append("")
         out += [f"- {b}" for b in bullets]
-    if extra:
-        out.append("\n" + extra)
     out.append("\n" + typst_block("]"))
     out.append(":::\n")
     return "\n".join(out)
@@ -154,11 +151,15 @@ def talk_links(t: dict) -> str:
 def publication(p: dict) -> str:
     authors = list(p["authors"])
     if p.get("me"):
-        authors[p["me"] - 1] = f"**{authors[p['me'] - 1]}**"
+        mine = authors[p["me"] - 1]
+        # bold Tim's name only (a group entry: "napari contributors, including TR Monko")
+        authors[p["me"] - 1] = mine.replace("TR Monko", "**TR Monko**") if "including" in mine else f"**{mine}**"
     parts = [", ".join(authors) + "."]
     parts.append(f"{p['title']}.")
     if p.get("status") == "in-preparation":
         parts.append("*In preparation.*")
+    elif p.get("type") == "software":
+        parts.append(f"Software, *{p['journal']}* ({p['year']}).")
     else:
         parts.append(f"*{p['journal']}* ({p['year']}).")
     if p.get("doi"):
@@ -209,17 +210,13 @@ def projects_page(groups: list[dict]) -> str:
     return "\n".join(out)
 
 
-def cv_cards(cards: list[dict]) -> str:
-    """The group's cards: a card grid on the page, a boxed grid in the PDF."""
-    html = ["::: {.content-visible when-format=\"html\"}", "::: {.project-grid .cv-cards}"]
-    html += [project_card_md({**c, "links": None}, f"[{c['title']}]{{.card-title}}") for c in cards]
-    html += [":::", ":::"]
-    calls = []
+def cv_areas(cards: list[dict]) -> list[str]:
+    """A group's areas as bullets: **Area:** what I do. `repo` `repo`"""
+    rows = []
     for c in cards:
-        repos = ", ".join(f"({typst_str(r.split('/')[-1])}, {typst_str(repo_url(r))})" for r in c.get("repos", []))
-        calls.append(f"  cv-card([{escape_typst(c['title'])}], [{md_to_typst(c['text'].strip())}], ({repos},)),")
-    pdf = typst_block("#cv-cards(\n" + "\n".join(calls) + "\n)")
-    return "\n".join(html) + "\n\n" + pdf
+        repos = " ".join(f"[`{r.split('/')[-1]}`]({repo_url(r)})" for r in c.get("repos", []))
+        rows.append(f"**{c['title']}:** {c['text'].strip()}" + (f" {repos}" if repos else ""))
+    return rows
 
 
 def cv_projects(groups: list[dict]) -> list[str]:
@@ -232,7 +229,7 @@ def cv_projects(groups: list[dict]) -> list[str]:
         intro = g.get("cv_intro", g.get("intro", "")).strip()
         if g.get("links"):
             intro += " " + " · ".join(f"[{l['text']}]({l['href']})" for l in g["links"])
-        rows.append(entry(f"**{g['name']}** — {g['role']}", when(g), [intro], extra=cv_cards(g["cards"])))
+        rows.append(entry(f"**{g['name']}** — {g['role']}", when(g), [intro], cv_areas(g["cards"])))
     return rows
 
 
