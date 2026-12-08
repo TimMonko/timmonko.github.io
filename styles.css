@@ -38,3 +38,5 @@
 .cv-item ul { margin: .25rem 0 0; }
 /* the CV's repo names: the code style is enough, no underline */
 .cv-item li a:has(code) { text-decoration: none; }
+/* an event title without a link looks like one with a link */
+.talk-card .card-title > span { font-weight: 400; }

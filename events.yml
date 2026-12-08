@@ -1,8 +1,11 @@
-# Talks, workshops and other appearances, newest first. talks.qmd lists them.
+# Talks, workshops, hackathons and the rest, newest first. events.qmd lists
+# them; the CV takes its talks, workshops and hackathons from here too.
 #
-# Fields: title, date (YYYY-MM-DD), event, categories (one of: talk,
-# workshop (tutorials too), demo), with (co-presenters). poster: true files a
-# poster under talks, badged "poster" (the CV lists posters from cv/cv.yml).
+# Fields: title, date (YYYY-MM-DD; end: for several days), event (where),
+# categories (one of: talk (panels too), workshop (tutorials too), hackathon
+# (sprints too), other), kind (the badge, for `other`: demo, poster),
+# with (co-presenters), detail (a sentence, shown on the CV).
+# The CV lists posters from cv/cv.yml, so a poster here is page-only.
 # Links (all optional): youtube (video id), start (seconds into the video),
 # slides, materials, abstract.
 # image: a thumbnail for talks without a video, e.g. the title slide of a
@@ -30,6 +33,13 @@
   youtube: htL1Gv6ZVLE
   materials: https://napari.org/workshops/
 
+- title: "napari: explorative visualization and workflow building for scientific data analysis"
+  date: 2026-07-23
+  event: EuroSciPy 2026, Kraków
+  categories: [workshop]
+  with: Lorenzo Gaifas and Grzegorz Bokota
+  abstract: https://pretalx.com/euroscipy-2026/talk/TRFRMH/
+
 - title: "(Re)-connecting foundational libraries with their communities: successes, failures, and surprises in building the napari plugin sustainability initiative"
   date: 2026-07-20
   event: EuroSciPy 2026, Kraków
@@ -49,6 +59,8 @@
   date: 2026-07-16
   event: SciPy 2026, Minneapolis
   categories: [talk]
+  youtube: ZjLmCenqj2o
+  start: 1306
 
 - title: Create custom image visualization and analysis tools with napari
   date: 2026-07-13
@@ -100,13 +112,13 @@
 
 - title: "napari-ndev 0.11: a ready-made nuclei segmentation and measurement pipeline"
   date: 2025-02-10
-  event: YouTube
-  categories: [demo]
+  categories: [other]
+  kind: demo
   youtube: AsYcS1ABgkA
 
 - title: "Introducing napari-ndev: start-to-finish batch analysis without code"
-  date: 2024-11-25
-  when: "2024"
+  date: 2024-10-01
+  when: "Oct 2024"
   event: Virtual I2K 2024
   categories: [workshop]
   youtube: 8xvMDlrItuI
@@ -122,6 +134,33 @@
   date: 2024-10-01
   when: "Oct 2024"
   event: BioImaging North America (BINA) 2024, Madison
-  categories: [talk]
-  poster: true
+  categories: [other]
+  kind: poster
   materials: https://ndev-kit.github.io/BINA_poster/
+
+- title: naPLari hackathon
+  date: 2026-07-24
+  end: 2026-07-29
+  event: Kraków, Poland
+  categories: [hackathon]
+
+- title: EuroSciPy 2026 sprints
+  date: 2026-07-18
+  end: 2026-07-19
+  event: EuroSciPy 2026, Kraków
+  categories: [hackathon]
+  detail: Mentored new contributors to napari, for some their first open-source contribution.
+
+- title: napari hackathon, Global BioImage Analysts' Society (GBIAS) conference 2025
+  date: 2025-10-26
+  end: 2025-10-29
+  event: RIKEN BDR, Kobe, Japan
+  categories: [hackathon]
+  detail: Co-led an 11-person, multi-day hackathon with the core team and community contributors.
+
+- title: SciPy 2025 sprints
+  date: 2025-07-12
+  when: "Jul 2025"
+  event: SciPy 2025, Tacoma
+  categories: [hackathon]
+  detail: Welcomed and mentored new contributors; planned collaborations with other Python packages.

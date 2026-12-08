@@ -40,4 +40,13 @@ for start-to-finish batch image analysis in napari without writing code.
 ecosystem is doing, began as my [URSSI](https://urssi.us) Early Career
 Fellowship project.
 
-[Talks](talks.qmd) · [Writing](writing.qmd) · [Projects](projects.qmd)
+Away from the screen, I'm a proud papa, and I love cooking, singing in a
+choir and birding. I live in the land of 10,000 lakes, but you'll more often
+find me stomping through marshes, hunkering downwind in the mud of the prairie
+potholes, or biking along our great rivers: the birds love Minnesota's
+variety of habitats. napari has also taken me around the world, and I'm
+grateful for the chance to explore lovely cities and countrysides (thank
+you, rest of the world, for your trains) and to see even more beautiful
+birds.
+
+[Events](events.qmd) · [Writing](writing.qmd) · [Projects](projects.qmd)

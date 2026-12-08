@@ -1,6 +1,6 @@
 ---
 title: Timothy R. Monko, PhD
-subtitle: napari community and operations manager
+subtitle: napari community and operations manager; developer and maintainer of open-source scientific Python
 pagetitle: CV · Tim Monko
 format:
   napari-html:

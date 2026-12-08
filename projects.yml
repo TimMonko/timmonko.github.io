@@ -1,20 +1,13 @@
 # What I work on, as cards. scripts/build.py turns this into the Projects page
-# (projects.qmd) and the "Open-source work" section of the CV, so the two
-# always match.
+# (projects.qmd).
 #
-# A group: id, name, intro (Markdown), links, cards. For the CV also: role,
-# start, end (YYYY; `present`), and cv_intro when the intro needs the page
-# around it. `cv: false` leaves a group off the CV.
+# A group: id, name, intro (Markdown), links, cards.
 # A card: title, text (Markdown, one or two sentences), links ({text, href}),
 # repos (owner/name; shown as chips with the name only).
 
 - id: sites
   name: Sites and data
-  role: creator and maintainer
-  start: 2025
-  end: present
   intro: Sites I built and keep running.
-  cv_intro: Sites and data about the napari community, built with Quarto.
   cards:
     - title: "nps: napari plugin sustainability"
       text: >-
@@ -42,15 +35,9 @@
 
 - id: napari
   name: napari
-  role: community and operations manager; core developer
-  start: 2025
-  end: present
   intro: >-
     What I work on in [napari](https://napari.org), a multi-dimensional image
     viewer for Python, and where.
-  cv_intro: >-
-    [napari](https://napari.org), a multi-dimensional image viewer for
-    Python.
   cards:
     - title: Community
       text: >-
@@ -78,9 +65,6 @@
 
 - id: ndev-kit
   name: ndev-kit
-  role: creator and lead developer
-  start: 2023
-  end: present
   intro: >-
     Start-to-finish batch image analysis in napari, without writing code:
     read any microscopy format, process folders of images, and measure the

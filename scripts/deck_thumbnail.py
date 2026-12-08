@@ -3,7 +3,7 @@
     uv run --with playwright scripts/deck_thumbnail.py 2026-11-cbias
 
 writes images/talks/2026-11-cbias.jpg from the published napari-talks deck;
-then set `image: images/talks/2026-11-cbias.jpg` on the talk in talks.yml.
+then set `image: images/talks/2026-11-cbias.jpg` on the talk in events.yml.
 Uses the Edge already installed (channel="msedge"); on other systems
 run `playwright install chromium` once and drop the channel.
 """

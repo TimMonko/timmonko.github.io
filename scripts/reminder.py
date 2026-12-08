@@ -5,8 +5,8 @@ output when there is anything to look at. Locally: `pixi run reminder`.
 
 Looks at:
 - new videos on the YouTube channels that host Tim's talks, whose title or
-  description mentions napari, ndev or Monko (and are not in talks.yml yet)
-- decks in TimMonko/napari-talks that talks.yml does not link
+  description mentions napari, ndev or Monko (and are not in events.yml yet)
+- decks in TimMonko/napari-talks that events.yml does not link
 - releases on PyPI of the packages Tim maintains
 - new public repos of TimMonko
 - the CV fact-check (scripts/check_cv.py)
@@ -29,7 +29,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-TALKS = ROOT / "talks.yml"
+TALKS = ROOT / "events.yml"
 
 # channel id -> name; RSS needs no API key
 CHANNELS = {
@@ -128,8 +128,8 @@ def main() -> int:
     since = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=args.days)
     known = TALKS.read_text(encoding="utf-8")
     sections = {
-        "Videos that may be talks (add to `talks.yml`)": videos(since, known),
-        "napari-talks decks not in `talks.yml`": decks(known),
+        "Videos that may be talks (add to `events.yml`)": videos(since, known),
+        "napari-talks decks not in `events.yml`": decks(known),
         "Package releases (Projects page)": releases(since),
         "New repos (Projects page)": repos(since),
     }

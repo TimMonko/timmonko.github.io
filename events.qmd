@@ -1,10 +1,10 @@
 ---
-title: Talks
-description: Talks and workshops, mostly about napari.
+title: Events
+description: Talks, workshops, hackathons and sprints, mostly about napari.
 listing:
-  id: talks
-  contents: talks.yml
-  template: talks.ejs
+  id: events
+  contents: events.yml
+  template: events.ejs
   sort: "date desc"
   date-format: "MMM YYYY"
   categories: unnumbered
@@ -15,5 +15,5 @@ listing:
 
 Pick a type on the right to filter.
 
-::: {#talks}
+::: {#events}
 :::

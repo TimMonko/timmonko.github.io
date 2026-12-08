@@ -1,7 +1,7 @@
 project:
   type: website
   output-dir: _site
-  render: [index.qmd, talks.qmd, writing.qmd, projects.qmd, cv.qmd]
+  render: [index.qmd, events.qmd, writing.qmd, projects.qmd, cv.qmd]
 
 website:
   title: Tim Monko
@@ -11,7 +11,7 @@ website:
     left:
       - href: index.qmd
         text: About
-      - talks.qmd
+      - events.qmd
       - writing.qmd
       - projects.qmd
       - href: cv.qmd

@@ -1,18 +1,16 @@
-# Tim's CV, as data. scripts/build.py turns this, publications.yml,
-# ../talks.yml and ../projects.yml (the open-source work, as on the Projects
-# page) into _generated/cv.md, which cv.qmd renders as the CV page and its
-# PDF. Talks and workshops come from talks.yml (the Talks page);
-# `talks` below only holds the ones that are not on the Talks page (research
-# talks without recordings or slides).
+# Tim's CV, as data. scripts/build.py turns this, publications.yml and
+# ../events.yml (talks, workshops, hackathons) into _generated/cv.md, which
+# cv.qmd renders as the CV page and its PDF. `talks` below only holds talks
+# that are not on the Events page (research talks without recordings or
+# slides).
 #
-# This file is public (the repo is). Nothing private goes here: no phone
-# number, and nothing about other people beyond what they published
-# themselves.
+# This file is public (the repo is). No phone number. Mentees are named with
+# Tim's OK (2026-12-08), with their project but not where they are now.
 #
 # Dates: YYYY, YYYY-MM or YYYY-MM-DD; `end: present` for ongoing.
 
 name: Timothy R. Monko, PhD
-role: napari community and operations manager
+role: napari community and operations manager; developer and maintainer of open-source scientific Python
 links:
   - {text: tim@napari.org, href: "mailto:tim@napari.org"}
   - {text: timmonko.github.io, href: "https://timmonko.github.io"}
@@ -28,28 +26,16 @@ education:
     where: Lebanon Valley College, Annville, PA
     date: 2016
 
-# Hackathons and sprints (not talks): CV only for now
-events:
-  - title: naPLari hackathon
-    where: Kraków, Poland
-    start: 2026-07-24
-    end: 2026-07-29
-  - title: EuroSciPy 2026 sprints
-    where: Kraków, Poland
-    start: 2026-07-18
-    end: 2026-07-19
-    detail: Mentored new contributors to napari, for some their first open-source contribution.
-  - title: napari hackathon, Global BioImage Analysts' Society (GBIAS) conference 2025
-    where: RIKEN BDR, Kobe, Japan
-    start: 2025-10-26
-    end: 2025-10-29
-    detail: Co-led an 11-person, multi-day hackathon with the core team and community contributors.
-  - title: SciPy 2025 sprints
-    where: Tacoma, WA
-    date: 2025-07
-    detail: Welcomed and mentored new contributors; planned collaborations with other Python packages.
-
-research:
+# Jobs, newest first: napari, then research
+experience:
+  - title: Community and operations manager; core developer
+    where: "[napari](https://napari.org), a multi-dimensional image viewer for Python"
+    start: 2025
+    end: present
+    bullets:
+      - Community manager; welcomes newcomers and helps users become contributors through community meetings, onboarding, sprints, hackathons and the napari blog.
+      - Release manager, and maintainer of the napari docs, workshops and plugin template.
+      - Supports the plugin ecosystem (plugin engine, hub and manager), packaging and shared CI.
   - title: Postdoctoral researcher
     where: Department of Pediatrics, Division of Neonatology, University of Minnesota
     with: Thomas W. Bastian, PhD
@@ -120,6 +106,45 @@ teaching:
       - Teaching assistant in genetics, biochemistry and chemistry.
       - Co-created a tutoring program for students with disabilities, and tutored in it.
       - Assistant at a biomedical summer camp.
+
+# Mentees: name, who (their stage and lab), project. Order as on the old CV.
+mentorship:
+  - name: Livia Reeves
+    who: undergraduate, Bastian Lab
+    project: Honors thesis on fetal brain development during iron deficiency.
+  - name: Jane Crosby
+    who: LSSURP summer student, Bastian Lab
+    project: Independent summer project on iron homeostasis in early neuronal development.
+  - name: Sophie Ostergren
+    who: undergraduate, Bastian Lab
+    project: Independent project on neuronal synapse development in iron deficiency.
+  - name: Emma Tripp
+    who: undergraduate, Bastian Lab
+    project: Technical training; first-author project on iron handling and ferritinophagy in iron-deficient primary neurons.
+  - name: Daniel Mendez
+    who: PhD student, Graduate Program in Neuroscience, Bastian Lab
+    project: Bioimage analysis of primary neuronal cultures and serial block-face electron microscopy (SBF-SEM); multi-dimensional statistics for mitochondria.
+  - name: Chloe Puglisi
+    who: PhD student, Graduate Program in Neuroscience, Vuong Lab
+    project: Thesis development on microglia and fetal neuronal development; high-throughput, machine-learning image analysis of microglia–neuron co-cultures and whole-brain immunohistochemistry.
+  - name: Julie Bailard
+    who: PhD student, Graduate Program in Neuroscience, Bastian Lab
+    project: Thesis work developing a rat model of gestational iron deficiency.
+  - name: Elizabeth Kiffmeyer
+    who: PhD student, Graduate Program in Neuroscience, Chen Lab
+    project: Thesis development on embryonic neurogenesis and axon development; bioimage analysis.
+  - name: Duke Roan
+    who: master's student, Vercellotti and Belcher Labs, Hematology, Oncology and Transplantation
+    project: Image analysis methods for blood and lung samples from models of sickle cell disease.
+  - name: Jaclyn Rebertus
+    who: Nakagawa Lab
+    project: Independent project on neurogenesis and microglia in the fetal brain; published (PNAS 2022).
+  - name: Jeff Stolley
+    who: Nakagawa Lab
+    project: Independent project on the thalamus-derived peptide VGF in neocortical neurogenesis and cell fate; published (PNAS 2022).
+  - name: Ella Borgenheimer
+    who: Nakagawa Lab
+    project: Independent project using Mosaic Analysis with Double Markers (MADM) to study neocortical neurogenesis.
 
 # Research talks that are not on the Talks page
 talks:
@@ -256,15 +281,18 @@ service:
 
 awards:
   - title: URSSI Early Career Fellowship (Fall 2025 cohort)
-    date: 2025
+    start: 2025
+    end: 2026
     detail: "Sustainable practices in napari's plugin ecosystem."
   - title: Science in Society Journalism Award, National Association of Science Writers
     date: 2022-10
     detail: "For “Why are Police Using a World War I–Era Chemical Weapon on Civilians?” in *Scientific American*."
   - title: Masonic Institute for the Developing Brain Postdoctoral Fellow Research Award
     start: 2023
+    end: 2025
   - title: NIH T32 Postdoctoral Training Grant in Hematology
     start: 2022
+    end: 2024
   - title: NIH T32 Predoctoral Training Grant in Visual Sciences and Ophthalmology
     start: 2019
     end: 2021

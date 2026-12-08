@@ -58,7 +58,7 @@
     if subtitle != none {
       linebreak()
       v(0.15em)
-      text(size: 11pt, fill: cv-accent)[#subtitle]
+      text(size: 10pt, fill: cv-accent)[#subtitle]
     }
   })
   doc

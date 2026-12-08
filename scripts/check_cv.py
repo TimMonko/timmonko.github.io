@@ -5,7 +5,7 @@
 - each DOI in cv/publications.yml: title, year and author count vs Crossref
 - papers by Tim on Europe PMC or ORCID that are not in publications.yml
   (preprints are skipped when their published version is listed)
-- every link in talks.yml, writing.yml, projects.yml and cv/*.yml still answers
+- every link in events.yml, writing.yml, projects.yml and cv/*.yml still answers
 
 Prints a report; exits 1 when something needs a look, so CI can flag it.
 """
@@ -98,7 +98,7 @@ def missing_papers(pubs: list[dict]) -> list[str]:
 
 
 def links() -> list[str]:
-    text = "".join(p.read_text(encoding="utf-8") for p in [ROOT / "talks.yml", ROOT / "writing.yml", ROOT / "projects.yml", *sorted((ROOT / "cv").glob("*.yml"))])
+    text = "".join(p.read_text(encoding="utf-8") for p in [ROOT / "events.yml", ROOT / "writing.yml", ROOT / "projects.yml", *sorted((ROOT / "cv").glob("*.yml"))])
     urls = sorted(set(re.findall(r"https?://[^\s\")\]]+", text)))
     urls += [f"https://doi.org/{d}" for d in re.findall(r"^\s+doi: (\S+)", text, re.M)]
     broken = []
