@@ -4,7 +4,7 @@
 // No indentation below: Quarto reads the output as Markdown, where indented
 // lines become code blocks.
 const youtubeUrl = (item) => item.youtube ? `https://youtu.be/${item.youtube}${item.start ? `?t=${item.start}` : ''}` : undefined;
-const kind = (item) => (item.categories && item.categories[0]) || 'talk';
+const kind = (item) => item.poster ? 'poster' : (item.categories && item.categories[0]) || 'talk';
 %>
 <div class="talk-grid list">
 <% for (const item of items) { const video = youtubeUrl(item); const href = video || item.slides || item.materials || item.abstract; %>

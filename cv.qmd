@@ -8,9 +8,12 @@ format:
     toc-title: Sections
   typst:
     papersize: us-letter
-    margin: {x: 1.8cm, y: 1.8cm}
-    fontsize: 10pt
-format-links: [typst]
+    margin: {x: 1.9cm, top: 1.7cm, bottom: 2cm}
+    template-partials: [cv/typst-show.typ]
+format-links:
+  - text: PDF
+    href: cv.pdf
+    icon: file-pdf
 ---
 
 {{< include cv/_generated.md >}}

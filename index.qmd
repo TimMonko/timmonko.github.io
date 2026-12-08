@@ -38,6 +38,6 @@ for start-to-finish batch image analysis in napari without writing code.
 
 [nps](https://timmonko.github.io/nps/), which measures how napari's plugin
 ecosystem is doing, began as my [URSSI](https://urssi.us) Early Career
-Fellowship project. I'm based in Minnesota.
+Fellowship project.
 
 [Talks](talks.qmd) · [Writing](writing.qmd) · [Projects](projects.qmd)

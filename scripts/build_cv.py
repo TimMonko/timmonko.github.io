@@ -64,17 +64,31 @@ def sort_key(item: dict) -> str:
     return str(d).split(",")[-1].strip()
 
 
+def typst(code: str) -> str:
+    """Raw Typst for the PDF; the HTML page drops it."""
+    return f"`{code}`{{=typst}}"
+
+
 def entry(title: str, date: str, lines: list[str] | None = None, bullets: list[str] | None = None) -> str:
-    """One CV row: title on the left, date on the right, details below."""
-    # `#h(1fr)` pushes the date to the right in the PDF (Typst); HTML ignores it
-    out = [f"::: {{.cv-item}}", f"[{title}]{{.cv-title}} `#h(1fr)`{{=typst}}[{date}]{{.cv-date}}"]
+    """One CV row: title on the left, date on the right, details below.
+
+    The PDF wraps it in #cv-entry (cv/typst-show.typ), which keeps a row on
+    one page; the HTML page styles the .cv-* classes (styles.css).
+    """
+    out = [
+        "::: {.cv-item}",
+        "```{=typst}\n#cv-entry[\n```",
+        # #cv-row[title][date]: two columns, so a long title wraps beside its date
+        f"{typst('#cv-row[')}[{title}]{{.cv-title}}{typst('][')} [{date}]{{.cv-date}}{typst(']')}",
+    ]
     details = [line for line in lines or [] if line]
     if details:
         # one paragraph with hard line breaks: tighter than a paragraph per line
-        out.append("\n[" + "\\\n".join(details) + "]{.cv-where}")
+        out.append("\n" + typst("#cv-detail[") + "[" + "\\\n".join(details) + "]{.cv-where}" + typst("]"))
     if bullets:
         out.append("")
         out += [f"- {b}" for b in bullets]
+    out.append("\n```{=typst}\n]\n```")
     out.append(":::\n")
     return "\n".join(out)
 
@@ -127,7 +141,7 @@ def main() -> None:
     ]))
 
     # talks: the Talks page (talks, plus demos) and research talks from cv.yml
-    given = [t for t in talks if t["categories"][0] in ("talk", "demo")]
+    given = [t for t in talks if t["categories"][0] in ("talk", "demo") and not t.get("poster")]
     rows = [
         entry(f"**{t['title']}**", talk_date(t), [t["event"], talk_links(t)])
         for t in sorted(given, key=lambda t: str(t["date"]), reverse=True)

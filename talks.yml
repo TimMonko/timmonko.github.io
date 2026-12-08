@@ -1,7 +1,8 @@
 # Talks, workshops and other appearances, newest first. talks.qmd lists them.
 #
 # Fields: title, date (YYYY-MM-DD), event, categories (one of: talk,
-# workshop (tutorials too), demo, poster), with (co-presenters).
+# workshop (tutorials too), demo), with (co-presenters). poster: true files a
+# poster under talks, badged "poster" (the CV lists posters from cv/cv.yml).
 # Links (all optional): youtube (video id), start (seconds into the video),
 # slides, materials, abstract.
 # image: a thumbnail for talks without a video, e.g. the title slide of a
@@ -121,5 +122,6 @@
   date: 2024-10-01
   when: "Oct 2024"
   event: BioImaging North America (BINA) 2024, Madison
-  categories: [poster]
+  categories: [talk]
+  poster: true
   materials: https://ndev-kit.github.io/BINA_poster/
