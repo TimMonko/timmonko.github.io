@@ -9,8 +9,9 @@ Looks at:
 - decks in TimMonko/napari-talks that talks.yml does not link
 - releases on PyPI of the packages Tim maintains
 - new public repos of TimMonko
+- the CV fact-check (scripts/check_cv.py)
 
-Standard library only. Set GH_TOKEN to avoid GitHub's unauthenticated rate limit.
+Standard library, plus PyYAML for the CV check. Set GH_TOKEN to avoid GitHub's unauthenticated rate limit.
 """
 
 from __future__ import annotations
@@ -132,6 +133,11 @@ def main() -> int:
         "Package releases (Projects page)": releases(since),
         "New repos (Projects page)": repos(since),
     }
+    # the CV fact-check (needs PyYAML): publications vs Crossref, missing
+    # papers, broken links
+    check = subprocess.run([sys.executable, str(ROOT / "scripts" / "check_cv.py")], capture_output=True, text=True)
+    if check.returncode != 0:
+        sections["CV check (`pixi run cv-check`)"] = [check.stdout.strip() or check.stderr.strip()[-2000:]]
     found = {k: v for k, v in sections.items() if v}
     if not found:
         print(f"Nothing new since {since:%Y-%m-%d}.")

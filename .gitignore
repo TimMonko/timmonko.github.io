@@ -4,3 +4,7 @@
 *_files/
 
 **/*.quarto_ipynb
+/cv/_generated.md
+/site_libs/
+/*-listing.json
+/*.html

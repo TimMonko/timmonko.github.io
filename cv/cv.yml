@@ -1,0 +1,305 @@
+# Tim's CV, as data. scripts/build_cv.py turns this, publications.yml and
+# ../talks.yml into cv/_generated.md, which cv.qmd renders as the CV page
+# and its PDF. Talks and workshops come from talks.yml (the Talks page);
+# `talks` below only holds the ones that are not on the Talks page (research
+# talks without recordings or slides).
+#
+# This file is public (the repo is). Nothing private goes here: no phone
+# number, and nothing about other people beyond what they published
+# themselves.
+#
+# Dates: YYYY, YYYY-MM or YYYY-MM-DD; `end: present` for ongoing.
+
+name: Timothy R. Monko, PhD
+role: napari community and operations manager
+links:
+  - {text: tim@napari.org, href: "mailto:tim@napari.org"}
+  - {text: timmonko.github.io, href: "https://timmonko.github.io"}
+  - {text: github.com/TimMonko, href: "https://github.com/TimMonko"}
+  - {text: "ORCID 0000-0003-4905-757X", href: "https://orcid.org/0000-0003-4905-757X"}
+
+education:
+  - degree: PhD, Neuroscience
+    where: University of Minnesota, Minneapolis, MN
+    date: 2021-12
+    detail: "Advisor: Yasushi Nakagawa. Committee: Marija Cvetanovic, Lorene Lanier, Lucy Vulchanova."
+  - degree: BS, Neuroscience; Biochemistry & Molecular Biology
+    where: Lebanon Valley College, Annville, PA
+    date: 2016
+
+# Open-source roles and projects
+software:
+  - title: napari, community and operations manager; core developer
+    where: "[napari](https://napari.org), a multi-dimensional image viewer for Python"
+    start: 2025
+    end: present
+    bullets:
+      - Community manager and release manager.
+      - "Maintainer of the [napari-plugin-template](https://github.com/napari/napari-plugin-template)."
+      - "Contributor to napari and its docs, workshops, plugin infrastructure and packaging. Cite as napari contributors (2019–2026), [doi:10.5281/zenodo.3555620](https://doi.org/10.5281/zenodo.3555620)."
+  - title: ndev-kit, lead developer
+    where: "[ndev-kit](https://ndev-kit.github.io) (napari-ndev, ndevio, nbatch, ndev-settings)"
+    start: 2023
+    end: present
+    bullets:
+      - Tools for start-to-finish batch microscopy image analysis in napari, without writing code, bridging the napari viewer and batch Python scripting.
+  - title: napari plugin sustainability (nps)
+    where: "[timmonko.github.io/nps](https://timmonko.github.io/nps/)"
+    start: 2025
+    end: present
+    bullets:
+      - Measures the health of napari's plugin ecosystem from GitHub, PyPI and conda-forge data. Began as my URSSI Early Career Fellowship project.
+
+# Hackathons and sprints (not talks): CV only for now
+events:
+  - title: naPLari hackathon
+    where: Kraków, Poland
+    start: 2026-07-24
+    end: 2026-07-29
+  - title: EuroSciPy 2026 sprints
+    where: Kraków, Poland
+    start: 2026-07-18
+    end: 2026-07-19
+    detail: Mentored new contributors to napari, for some their first open-source contribution.
+  - title: napari hackathon, Global BioImage Analysts' Society (GBIAS) conference 2025
+    where: RIKEN BDR, Kobe, Japan
+    start: 2025-10-26
+    end: 2025-10-29
+    detail: Co-led an 11-person, multi-day hackathon with the core team and community contributors.
+  - title: SciPy 2025 sprints
+    where: Tacoma, WA
+    date: 2025-07
+    detail: Welcomed and mentored new contributors; planned collaborations with other Python packages.
+
+research:
+  - title: Postdoctoral researcher
+    where: Department of Pediatrics, Division of Neonatology, University of Minnesota
+    with: Thomas W. Bastian, PhD
+    start: 2022
+    end: 2026
+    bullets:
+      - Studied how mitochondrial function and cytoskeletal dynamics interact in primary neuronal cultures, to understand deficits in axon outgrowth and bioenergetics in disease models including iron deficiency.
+      - Developed automated, high-throughput image analysis with machine learning for multivariate spatiotemporal morphology (released as napari-ndev), used in collaborations on embryonic neural development, neuro-immune interactions and hematologic disorders.
+  - title: Graduate researcher
+    where: Department of Neuroscience, University of Minnesota
+    with: Yasushi Nakagawa, MD, PhD
+    start: 2017
+    end: 2021
+    bullets:
+      - Showed that thalamocortical axons provide extrinsic regulation for the production and fate of neurons in the embryonic mouse neocortex, and how they regulate microglia during neurogenesis.
+  - title: Undergraduate researcher
+    where: Department of Biology, Lebanon Valley College
+    with: Erica L. Unger, PhD
+    start: 2014
+    end: 2016
+    bullets:
+      - Molecular and behavioral outcomes in a rat model of perinatal iron deficiency; quantified neurotransmitters in brain and cultured cells by liquid chromatography–mass spectrometry.
+  - title: Lab technician
+    where: Department of Biology, Lebanon Valley College
+    with: Robert Carey, PhD
+    start: 2015
+    end: 2016
+
+teaching:
+  - title: Instructor, Mayo Innovation Scholars Program (GST458)
+    where: Augsburg University, Minneapolis, MN
+    start: 2022
+    end: 2025
+    bullets:
+      - Mentored teams of undergraduates and an MBA student researching next steps for a Mayo Clinic inventor's medical device, across science, healthcare, economics, policy and entrepreneurship.
+  - title: Adjunct instructor, Neurobiology Lab (BIO475L)
+    where: Augsburg University
+    date: 2022, 2024
+    bullets:
+      - Designed and led two lab sections for 25 students; created nine new labs for this capstone course.
+  - title: Adjunct instructor, Introduction to Biology (BIO151, BIO151-L)
+    where: Augsburg University
+    start: 2021
+    end: 2023
+    bullets:
+      - Taught over 50 students in immersive lecture periods and 20 in weekly hybrid labs.
+  - title: Invited lecturer, Neuroanatomy
+    where: Macalester College, St Paul, MN
+    start: 2024
+    end: 2025
+  - title: Guest lecturer, Development of the Nervous System (NSCI 4101)
+    where: University of Minnesota
+    date: 2020
+    bullets:
+      - Flipped, online lecture series for about 150 senior undergraduates during COVID-19.
+  - title: Teaching assistant, Developmental Neurobiology (NSCI 8211)
+    where: University of Minnesota
+    start: 2017
+    end: 2018
+  - title: Lecturer and teaching assistant, Neurobiology Laboratory (NSCI 4105)
+    where: University of Minnesota
+    date: 2017
+  - title: Teaching assistant, Genetics, Biochemistry and Chemistry; disabilities tutor (co-created the program); biomedical summer camp assistant
+    where: Lebanon Valley College
+    start: 2013
+    end: 2016
+
+# Research talks that are not on the Talks page
+talks:
+  - title: Iron is essential for axon growth during the earliest stages of neural development
+    where: Masonic Institute for the Developing Brain Colloquium, University of Minnesota
+    date: 2024-01
+  - title: Iron is essential for axon growth during the earliest stages of neural development
+    where: Garibaldi Conference, Hematology, Oncology and Transplant Division, University of Minnesota
+    date: 2023-05, 2024-03
+  - title: Thalamocortical axons regulate neocortical neurogenesis and microglia
+    where: Graduate Program in Neuroscience Colloquium, University of Minnesota
+    date: 2019-03, 2020-05, 2021-03
+  - title: Thalamocortical axons regulate neocortical neurogenesis and microglia
+    where: Developmental Biology Seminar Series, University of Minnesota
+    date: 2019-07, 2020-12, 2021-09
+  - title: Thalamocortical axons regulate neocortical neurogenesis and microglia
+    where: Stem Cell Institute Seminar Series, University of Minnesota
+    date: 2019-02
+  - title: Thalamocortical axons regulate neocortical neurogenesis and microglia (invited)
+    where: Gordon Research Seminar in Neural Development, Rhode Island
+    date: 2018-08
+
+posters:
+  - title: Iron is essential for axon growth during the earliest stages of neural development
+    authors: TR Monko, J Bailard, L Reeves, E Tripp, J Crosby, S Ostergren, D Mickelson, M Georgieff, T Bastian
+    where: BioIron 2025, Montreal, QC
+    date: 2025-05
+  - title: Induction of iron deficiency and excess in a human retinal microvascular endothelial cell culture model
+    authors: K Terai, TR Monko, T Bastian, E Ingolfsland
+    where: Pediatric Academic Societies (PAS) 2025, Honolulu, HI
+    date: 2025-04
+  - title: High-throughput image processing with napari-ndev for the generalizable quantification of neurodevelopment
+    authors: TR Monko, C Puglisi, J Crosby, E Tripp, S Ostergren, E Kiffmeyer, T Bastian
+    where: BioImaging North America, Madison, WI; Minnesota BioImaging Symposium, Austin, MN
+    date: 2024-10
+  - title: Ferritin degradation and axon development in a model of iron deficiency
+    authors: J Crosby, TR Monko, T Bastian, M Georgieff
+    where: Summer Undergraduate Research Expo, University of Minnesota
+    date: 2024-08
+  - title: Netrin/DCC mutant mice have alterations in neocortical neurogenesis
+    authors: E Kiffmeyer, TR Monko, Z Chen
+    where: Graduate Program in Neuroscience Retreat, University of Minnesota
+    date: 2024-02
+  - title: Maternal gut microbiota modulation of microglia morphology in the fetal brain
+    authors: C Puglisi, TR Monko, M Aldhafeeri, M Lewandowski, A Shekarabi, HE Vuong
+    where: Graduate Program in Neuroscience Retreat, University of Minnesota
+    date: 2024-02
+  - title: Sufficient iron is essential for proper axon growth and mitochondria localization
+    authors: TR Monko, S Ostergren, K Devgun, D Mickelson, T Bastian
+    where: Society for Neuroscience, Washington, DC
+    date: 2023-11
+  - title: Neuronal iron status and mitochondria regulate axon development during early periods of dynamic growth
+    authors: TR Monko, S Ostergren, T Bastian
+    where: Midwest Society for Pediatric Research, Chicago, IL
+    date: 2022-10
+  - title: Thalamocortical axons regulate neurogenesis and cell fate in sensory areas of the mouse neocortex
+    authors: TR Monko, J Stolley, S Dabruzzi, P Goncharov, S Salton, Y Nakagawa
+    where: Society for Neuroscience (virtual); FENS Virtual Forum; GPN Retreat, University of Minnesota
+    date: 2020-07
+  - title: Thalamocortical axons regulate neurogenesis in sensory areas of the mouse neocortex
+    authors: TR Monko, J Stolley, S Dabruzzi, P Goncharov, S Salton, Y Nakagawa
+    where: Neuroscience 2019, Chicago, IL
+    date: 2019-10
+  - title: "Synergistic regulation of neocortical neurogenesis by thalamocortical axons and microglia: a novel approach to area specification"
+    authors: TR Monko, J Stolley, S Dabruzzi, P Goncharov, Y Nakagawa
+    where: EMBO Developmental Neurobiology Practical Course, King's College London
+    date: 2019-07
+  - title: Thalamocortical axons regulate neurogenesis and microglia in mouse neocortex
+    authors: TR Monko, J Stolley, S Dabruzzi, P Goncharov, Y Nakagawa
+    where: 8th Annual Spring Vision Research Symposium, University of Minnesota
+    date: 2019-04
+  - title: Thalamocortical axons regulate neurogenesis and microglia number in sensory areas of the mouse neocortex
+    authors: TR Monko, J Stolley, S Dabruzzi, Y Nakagawa
+    where: Gordon Research Seminar and Conference in Neural Development
+    date: 2018-08
+  - title: Anxiety-like behavior and serotonin transporter levels are altered in a rat model of perinatal iron deficiency
+    authors: TR Monko, EN Spurlin, DM Portzline, YE Byler, NP Scullin, CC Simion, EL Unger
+    where: Undergraduate Research at the Capitol, Harrisburg, PA
+    date: 2016-04
+  - title: Peri- and post-natal iron deficiency alters anxiety-like behavior in rats
+    authors: TR Monko, EN Spurlin, BJ Lipsett, MN Webb, EL Unger
+    where: Undergraduate Research Symposium in the Chemical and Biological Sciences, UMBC, MD
+    date: 2015-10
+  - title: Gestational and lactational iron deficiency alters behavior in rats
+    authors: EN Spurlin, TR Monko, EL Unger
+    where: Undergraduate Research Symposium in the Chemical and Biological Sciences, UMBC, MD
+    date: 2014-10
+  - title: Quantification of neurotransmitters using HILIC LC-MS/MS
+    authors: TR Monko, EN Spurlin, TJ Peelen, EL Unger
+    where: Undergraduate Research Symposium in the Chemical and Biological Sciences, UMBC, MD
+    date: 2014-10
+  - title: Iron deficiency alters dopamine regulation in rat brain and cell culture models
+    authors: TR Monko, EN Spurlin, NV Hedge, EL Unger
+    where: Disappearing Boundaries Summer Research Meeting, Elizabethtown College, PA
+    date: 2014-07
+
+peer_review:
+  - title: Nature Methods, reviewer
+    date: 2024-11
+    detail: A cloud-hosted open-source bioimage analysis platform; tested its front and back end, user experience and eight deep-learning models.
+  - title: Nature Methods, reviewer
+    date: 2024-11, 2025-05
+    detail: A major release of an open-source bioimage analysis web app; built test pipelines and checked local hosting.
+
+service:
+  - title: Early Career Working Group, BioImaging North America (BINA)
+    start: 2024-10
+    end: present
+    detail: Resources and bi-monthly webinars for early-career bioimaging specialists, including a series on learning to code for biologists.
+  - title: Community Cultivation Committee, Graduate Program in Neuroscience, University of Minnesota
+    start: 2024
+    end: 2025
+  - title: Adjunct faculty union negotiations, Augsburg University
+    date: 2022
+  - title: Rally for Medical Research on the Hill
+    date: 2021-09
+    detail: Advocated to Minnesota's senators and representatives for NIH funding.
+  - title: Crowd Control and Use of Force Ad-Hoc Committee, City of Minneapolis
+    date: 2021-05
+    detail: Expertise on tear gas health and safety.
+  - title: Advisory to Minnesota State Representatives on HF2604 (tear gas)
+    date: 2021-04
+  - title: Curriculum Committee, Graduate Program in Neuroscience, University of Minnesota
+    date: 2020
+  - title: Awards and Grants Committee, Graduate Program in Neuroscience, University of Minnesota
+    start: 2018
+    end: 2021
+  - title: Brain Awareness Week, Minneapolis middle schools
+    start: 2016
+    end: 2020
+  - title: Tutor, North Minneapolis Regional Library
+    start: 2016
+    end: 2017
+
+awards:
+  - title: URSSI Early Career Fellowship (Fall 2025 cohort)
+    date: 2025
+    detail: "Sustainable practices in napari's plugin ecosystem."
+  - title: Science in Society Journalism Award, National Association of Science Writers
+    date: 2022-10
+    detail: For "Why are Police Using a World War I–Era Chemical Weapon on Civilians?", Scientific American.
+  - title: Masonic Institute for the Developing Brain Postdoctoral Fellow Research Award
+    start: 2023
+  - title: NIH T32 Postdoctoral Training Grant in Hematology
+    start: 2022
+  - title: NIH T32 Predoctoral Training Grant in Visual Sciences and Ophthalmology
+    start: 2019
+    end: 2021
+  - title: NIH T32 Predoctoral Training Grant in Stem Cell Biology
+    start: 2017
+    end: 2019
+  - title: Morris Smithberg Award, Graduate Program in Neuroscience
+    date: 2017
+  - title: Owen A. Moe Biochemistry Award, Lebanon Valley College
+    date: 2016
+  - title: Camille DeClementi, VMD '90 Scholarship, Lebanon Valley College
+    start: 2013
+    end: 2016
+  - title: Beta Beta Beta National Biological Honor Society
+    start: 2014
+
+training:
+  - title: EMBO Developmental Neurobiology Practical Course
+    where: King's College London
+    date: 2019-07

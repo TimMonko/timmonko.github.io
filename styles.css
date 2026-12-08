@@ -26,3 +26,13 @@
 .project-card .repos { display: flex; gap: .4rem; flex-wrap: wrap; margin: 0; }
 .project-card .repos a { font-family: var(--bs-font-monospace); font-size: .8rem; padding: .1rem .45rem; border-radius: 4px; text-decoration: none; background: color-mix(in srgb, var(--bs-link-color) 12%, transparent); }
 .project-group > p { max-width: 46rem; }
+
+/* CV */
+.cv-links { color: var(--bs-secondary-color); }
+.cv-item { margin: 0 0 .9rem; }
+.cv-item > p:first-child { display: flex; justify-content: space-between; gap: 1rem; margin: 0; }
+.cv-title { flex: 1; }
+.cv-date { flex: none; color: var(--bs-secondary-color); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.cv-where { color: var(--bs-secondary-color); }
+.cv-item p { margin: 0; }
+.cv-item ul { margin: .25rem 0 0; }

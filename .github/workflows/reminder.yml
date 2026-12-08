@@ -1,6 +1,6 @@
 # Monthly: open an issue listing what might belong on the site (new videos on
 # the channels that host Tim's talks, new napari-talks decks, package releases,
-# new repos). Nothing new, no issue. See scripts/reminder.py.
+# new repos, and the CV fact-check). Nothing new, no issue. See scripts/reminder.py.
 name: Site check
 
 on:
@@ -17,6 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - run: python3 -m pip install --quiet pyyaml
       - run: python3 scripts/reminder.py --issue
         env:
           GH_TOKEN: ${{ github.token }}

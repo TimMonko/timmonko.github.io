@@ -1,0 +1,16 @@
+---
+title: Timothy R. Monko, PhD
+subtitle: napari community and operations manager
+pagetitle: CV · Tim Monko
+format:
+  napari-html:
+    toc: true
+    toc-title: Sections
+  typst:
+    papersize: us-letter
+    margin: {x: 1.8cm, y: 1.8cm}
+    fontsize: 10pt
+format-links: [typst]
+---
+
+{{< include cv/_generated.md >}}

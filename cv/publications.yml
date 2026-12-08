@@ -1,0 +1,47 @@
+# Publications, newest first. scripts/check_cv.py compares each DOI with
+# Crossref (title, year, authors) and lists papers on Europe PMC and ORCID
+# that are missing here. `authors` is how the paper lists them; `me` marks
+# Tim's position (counted from 1) so the CV can bold it.
+# status: in-preparation | preprint | (omit for published)
+
+- title: "napari-ndev: a generalizable start-to-finish plugin for batch bioimage processing and analysis without code"
+  authors: [TR Monko]
+  me: 1
+  status: in-preparation
+
+- title: Iron Deficiency Impairs Mitochondrial Energetics and Early Axonal Growth and Branching in Developing Hippocampal Neurons
+  authors: [DC Mendez, K Devgun, LH Carlson, DJ Mickelson, TR Monko, L Reeves, LM Lanier, MK Georgieff, TW Bastian]
+  me: 5
+  journal: The Journal of Nutrition
+  year: 2026
+  doi: 10.1016/j.tjnut.2026.101630
+
+- title: Cellular Iron Deficiency Disrupts Thyroid Hormone Regulated Gene Expression in Developing Hippocampal Neurons
+  authors: [TR Monko, EH Tripp, SE Burr, KN Gunderson, LM Lanier, MK Georgieff, TW Bastian]
+  me: 1
+  journal: The Journal of Nutrition
+  year: 2024
+  doi: 10.1016/j.tjnut.2023.11.007
+
+- title: Thalamocortical axons regulate neurogenesis and laminar fates in the early sensory cortex
+  authors: [TR Monko, J Rebertus, J Stolley, SR Salton, Y Nakagawa]
+  me: 1
+  journal: Proceedings of the National Academy of Sciences (PNAS)
+  year: 2022
+  doi: 10.1073/pnas.2201355119
+
+- title: Reevaluating tear gas toxicity and safety
+  authors: [JL Brown, CE Lyons, C Toddes, TR Monko, R Tyshynsky]
+  me: 4
+  note: all authors contributed equally
+  journal: Inhalation Toxicology
+  year: 2021
+  doi: 10.1080/08958378.2021.1963887
+
+- title: Tear gas safety and usage practices
+  authors: [JL Brown, CE Lyons, C Toddes, TR Monko, R Tyshynsky]
+  me: 4
+  note: all authors contributed equally
+  journal: Journal of Science Policy & Governance
+  year: 2021
+  doi: 10.38126/JSPG180104

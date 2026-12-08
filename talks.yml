@@ -29,7 +29,7 @@
   youtube: htL1Gv6ZVLE
   materials: https://napari.org/workshops/
 
-- title: "(Re)-connecting foundational libraries with their communities: the napari plugin sustainability initiative"
+- title: "(Re)-connecting foundational libraries with their communities: successes, failures, and surprises in building the napari plugin sustainability initiative"
   date: 2026-07-20
   event: EuroSciPy 2026, Kraków
   categories: [talk]
@@ -37,12 +37,17 @@
   start: 6773
   abstract: https://pretalx.com/euroscipy-2026/talk/EALXXJ/
 
-- title: "(Re)-connecting foundational libraries with their communities: the napari plugin sustainability initiative"
+- title: "(Re)-connecting foundational libraries with their communities: successes, failures, and surprises in building the napari plugin sustainability initiative"
   date: 2026-07-17
   event: SciPy 2026, Minneapolis
   categories: [talk]
   youtube: PJcK1DTHanY
   abstract: https://pretalx.com/scipy-2026/talk/UNFTFU/
+
+- title: napari tools plenary
+  date: 2026-07-16
+  event: SciPy 2026, Minneapolis
+  categories: [talk]
 
 - title: Create custom image visualization and analysis tools with napari
   date: 2026-07-13
@@ -64,6 +69,12 @@
   categories: [workshop]
   materials: https://timmonko.github.io/urssi-docs/
 
+- title: Establishing a welcoming open source community to encourage lurkers and empower contributors
+  date: 2025-07-01
+  when: "Jul 2025"
+  event: Python in Heliophysics Community telecon
+  categories: [talk]
+
 - title: "From the outside, in: how the napari community supports users and empowers transition to contribution"
   date: 2025-07-11
   event: SciPy 2025, Tacoma
@@ -76,12 +87,12 @@
   event: SciPy 2025, Tacoma
   categories: [workshop]
   with: Draga Doncila Pop and Peter Sobolewski
-  materials: https://dragadoncila.github.io/napari-scipy2025-workshop/
+  materials: https://napari.org/napari-scipy2025-workshop/
   abstract: https://cfp.scipy.org/scipy2025/talk/MDJVGA/
 
-- title: "Careers speaker series: the BioImaging ToolBox"
+- title: "The BioImaging ToolBox: software tools for pre-nalysis, imaging, analysis and processing"
   date: 2025-05-01
-  event: BioImaging North America, Early Career Working Group
+  event: BioImaging North America Careers Speaker Series
   categories: [talk]
   youtube: VC7VogEoMUY
   start: 2770
@@ -100,9 +111,15 @@
   youtube: 8xvMDlrItuI
   materials: https://ndev-kit.github.io/tutorial/00_setup/
 
-- title: "napari-ndev: a plugin for generalizable start-to-finish batch analysis"
-  date: 2024-01-01
-  when: "2024"
-  event: BioImaging North America (BINA) 2024
+- title: High-throughput image processing with napari-ndev for the generalizable quantification of neurodevelopment
+  date: 2024-10-02
+  when: "Oct 2024"
+  event: BioImaging North America (BINA) 2024, Madison, and Minnesota BioImaging Symposium, Austin
+  categories: [talk]
+
+- title: High-throughput image processing with napari-ndev for the generalizable quantification of neurodevelopment
+  date: 2024-10-01
+  when: "Oct 2024"
+  event: BioImaging North America (BINA) 2024, Madison
   categories: [poster]
   materials: https://ndev-kit.github.io/BINA_poster/
