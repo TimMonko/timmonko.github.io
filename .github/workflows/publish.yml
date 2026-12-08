@@ -30,6 +30,11 @@ jobs:
         with:
           cache: true
 
+      # before `quarto add`: it reads the whole project, and the CV and
+      # Projects pages include files that scripts/build.py writes
+      - name: Generate the CV and Projects pages
+        run: pixi run build
+
       - name: Install the latest theme release
         env:
           GH_TOKEN: ${{ github.token }}
